@@ -10,3 +10,7 @@ df=pd.read_csv("data.csv")
 #print(df[["student_id","age"]])
 
 #print(df[df["age"]>18])
+
+#print(df.isnull())
+
+print(df.isnull().sum())

@@ -2,9 +2,10 @@ import numpy as np
 import pandas as pd
 
 np.random.seed(42)
-marks = np.random.randint(50, 100, 10)
+marks = np.random.randint(50, 100, 5)
+age=
 
-df = pd.DataFrame({"Student_ID": range(1, 11),"Marks": marks})
+df = pd.DataFrame({"Student_ID": range(1, 6),"Marks": marks})
 
 #print(df)
 
